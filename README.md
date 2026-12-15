@@ -75,3 +75,4 @@ Saved mixer presets load in 2026.2 only after they are re-saved through the new 
 Strezov Sampling and Afflatus Chapter I Strings are trademarks of Strezov Sampling. Kontakt and Native Instruments are trademarks of Native Instruments GmbH. Windows is a trademark of Microsoft Corporation. This page documents release history and upgrade guidance for the Windows edition only.
 
 <!-- m:8a0476950a -->
+
